@@ -1,0 +1,84 @@
+# =====================================================================
+# Tavares Bressan · .htaccess (Apache 2.4)
+# Ordem: 1) HTTPS  2) sem www  3) URL limpa (A: 301 de .html / B: reescrita interna)
+#        4) 404  5) GZIP  6) cache curto
+# =====================================================================
+
+Options -Indexes -MultiViews
+# Necessário porque /servicos (servicos.html) e a pasta /servicos/ têm o mesmo nome:
+# sem isto o Apache redirecionaria /servicos para /servicos/ antes das regras abaixo.
+DirectorySlash Off
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # ---------- 1) FORÇAR HTTPS (301) ----------
+  # Considera também proxies/CDN que terminam o SSL e enviam X-Forwarded-Proto.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+
+  # ---------- 2) PADRONIZAR SEM WWW (301) ----------
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+  # ---------- 3) URL LIMPA ----------
+  # Regra A (301): /index.html -> /   e   /pasta/index.html -> /pasta/
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s/((?:[^?\s]*/)?)index\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  # Regra A (301): /sobre.html -> /sobre   e   /servicos/bpc-loas.html -> /servicos/bpc-loas
+  # Usa THE_REQUEST (a requisição original), então não entra em loop com a Regra B.
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s/([^?\s]+?)\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  # Barra final: /sobre/ -> /sobre (uma única URL por página)
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+  # Regra B (reescrita interna): /sobre entrega sobre.html sem mudar a URL
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)$ /$1.html [L]
+</IfModule>
+
+# Arquivos do repositório (.git, .gitignore, README.md) nunca são servidos
+RedirectMatch 404 (^|/)\.git(/|$|ignore)
+RedirectMatch 404 ^/README\.md$
+
+# ---------- 4) PÁGINA 404 ----------
+ErrorDocument 404 /404.html
+
+# ---------- 5) COMPRESSÃO GZIP ----------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript text/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json application/ld+json
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE application/xml application/rss+xml application/atom+xml
+  AddOutputFilterByType DEFLATE font/ttf font/otf application/vnd.ms-fontobject application/x-font-ttf
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType font/woff2 .woff2
+  AddCharset utf-8 .html .css .js .xml .txt .svg
+</IfModule>
+
+# ---------- 6) CACHE QUASE ZERADO ----------
+# Sem Expires longos: o site precisa refletir cada deploy imediatamente.
+<IfModule mod_expires.c>
+  ExpiresActive Off
+</IfModule>
+
+<IfModule mod_headers.c>
+  # HTML (e feed/sitemap): o navegador sempre confere se há versão nova
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+    Header unset Expires
+  </FilesMatch>
+  # CSS, JS, imagens e fontes: no máximo 1 hora
+  <FilesMatch "\.(css|js|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|otf)$">
+    Header set Cache-Control "max-age=3600"
+    Header unset Expires
+  </FilesMatch>
+</IfModule>

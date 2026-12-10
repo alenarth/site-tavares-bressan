@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>
+  /* Google Consent Mode v2: tudo negado por padrão, antes de qualquer tag do Google */
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+  try {
+    if (localStorage.getItem('tb_consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<!-- GA4 desativado: google_analytics_id vazio no briefing.
+     Para ativar, troque G-XXXXXXXXXX pelo ID real e remova este comentário em volta das duas linhas abaixo.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dúvidas sobre INSS | Advogado Previdenciário em Curitiba</title>
+<meta name="description" content="Respostas sobre aposentadoria, benefícios negados, BPC/LOAS, pensão, revisão, honorários e atendimento online do escritório em Curitiba.">
+<!-- Projeto exemplo de portfólio (empresa fictícia): publicado com noindex para não aparecer nas buscas. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://tavaresbressan.offstagealen.com/faq">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Tavares Bressan Advocacia Previdenciária">
+<meta property="og:title" content="Dúvidas sobre INSS | Advogado Previdenciário em Curitiba">
+<meta property="og:description" content="Respostas sobre aposentadoria, benefícios negados, BPC/LOAS, pensão, revisão, honorários e atendimento online do escritório em Curitiba.">
+<meta property="og:url" content="https://tavaresbressan.offstagealen.com/faq">
+<meta property="og:image" content="https://tavaresbressan.offstagealen.com/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tavares Bressan Advocacia Previdenciária: advogado previdenciário em Curitiba">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dúvidas sobre INSS | Advogado Previdenciário em Curitiba">
+<meta name="twitter:description" content="Respostas sobre aposentadoria, benefícios negados, BPC/LOAS, pensão, revisão, honorários e atendimento online do escritório em Curitiba.">
+<meta name="twitter:image" content="https://tavaresbressan.offstagealen.com/assets/img/og-image.jpg">
+<meta name="twitter:image:alt" content="Tavares Bressan Advocacia Previdenciária: advogado previdenciário em Curitiba">
+<meta name="theme-color" content="#1F3A34">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Blog Tavares Bressan" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: { DEFAULT: '#1F3A34', dark: '#14271F', deep: '#0E1C18', soft: '#2E5249', tint: '#E4EBE8' },
+          gold: { DEFAULT: '#B08D57', light: '#D9C29A', soft: '#F1E9DC' },
+          cream: '#F7F5F0',
+          ink: '#1A1A1A'
+        },
+        fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+        borderRadius: { card: '15px', sm7: '7px' },
+        backgroundImage: {
+          'hero-overlay': 'linear-gradient(135deg, rgba(14,28,24,1) 0%, rgba(14,28,24,0.1) 100%)'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://tavaresbressan.offstagealen.com/#organization",
+   "name": "Tavares Bressan Advocacia Previdenciária",
+   "legalName": "Tavares Bressan Sociedade de Advogados",
+   "alternateName": "Tavares Bressan",
+   "url": "https://tavaresbressan.offstagealen.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://tavaresbressan.offstagealen.com/#logo",
+    "url": "https://tavaresbressan.offstagealen.com/assets/img/logo.webp",
+    "contentUrl": "https://tavaresbressan.offstagealen.com/assets/img/logo.webp",
+    "width": 467,
+    "height": 120,
+    "caption": "Tavares Bressan Advocacia Previdenciária"
+   },
+   "image": {
+    "@id": "https://tavaresbressan.offstagealen.com/#logo"
+   },
+   "telephone": "+5541900000000",
+   "taxID": "00.000.000/0001-00",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Registro da sociedade na OAB",
+    "value": "OAB/PR 0.000"
+   },
+   "foundingDate": "2012",
+   "sameAs": [
+    "https://instagram.com/tavaresbressan.adv"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tavaresbressan.offstagealen.com/#website",
+   "url": "https://tavaresbressan.offstagealen.com/",
+   "name": "Tavares Bressan Advocacia Previdenciária",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://tavaresbressan.offstagealen.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://tavaresbressan.offstagealen.com/faq",
+   "url": "https://tavaresbressan.offstagealen.com/faq",
+   "name": "Dúvidas sobre INSS | Advogado Previdenciário em Curitiba",
+   "description": "Respostas sobre aposentadoria, benefícios negados, BPC/LOAS, pensão, revisão, honorários e atendimento online do escritório em Curitiba.",
+   "isPartOf": {
+    "@id": "https://tavaresbressan.offstagealen.com/#website"
+   },
+   "inLanguage": "pt-BR",
+   "breadcrumb": {
+    "@id": "https://tavaresbressan.offstagealen.com/faq#breadcrumb"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Posso pedir o benefício sozinho pelo Meu INSS. Por que ter um advogado previdenciário?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pode, e muita gente faz isso. O advogado confere o CNIS, encontra períodos que faltam e compara as regras possíveis antes do pedido. Também acompanha exigências do INSS e controla prazos de recurso. Isso reduz o risco de indeferimento e de um benefício calculado abaixo do devido."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Moro fora de Curitiba. Posso ser atendido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O atendimento online vale para qualquer cidade do Brasil. Os documentos são enviados por foto ou PDF, as conversas acontecem por WhatsApp e videochamada e o contrato é assinado digitalmente. Pedidos ao INSS e processos na Justiça Federal são feitos de forma eletrônica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso ir até o escritório?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não é obrigatório. Quem prefere atendimento presencial pode agendar um horário no escritório, no Centro de Curitiba, de segunda a sexta, das 9h às 18h. Endereço e como chegar"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como acompanho o andamento do meu caso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A equipe avisa pelo WhatsApp cada movimentação importante, como exigências do INSS, perícias agendadas e decisões. Você também pode pedir uma atualização a qualquer momento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quais documentos preciso separar para a primeira análise?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Documento com foto, CPF, carteiras de trabalho, carnês de contribuição e, se tiver, a carta de indeferimento do INSS. Para aposentadoria especial, o PPP de cada empresa. Em casos de incapacidade, laudos e exames recentes. Se você não tiver o extrato do CNIS, ajudamos a tirar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como são cobrados os honorários?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Os honorários são definidos em contrato escrito, depois da análise do caso e antes de qualquer pedido ao INSS. A forma de cobrança varia conforme o tipo de caso e é explicada na conversa inicial. Você só assina se estiver de acordo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A primeira análise tem custo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A conversa inicial e a análise preliminar dos documentos servem para dizer se há um caminho possível e como seria o trabalho. As condições de cada etapa são informadas antes, sem cobrança surpresa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quais as formas de pagamento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As formas e datas de pagamento ficam definidas no contrato, de acordo com o tipo de caso. Tudo é combinado por escrito antes do início do trabalho."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês garantem que vou conseguir o benefício?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Nenhum advogado pode garantir resultado, e o Código de Ética da advocacia proíbe essa promessa. O que garantimos é uma análise técnica honesta, a orientação sobre o melhor caminho e o acompanhamento cuidadoso do seu caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Meu pedido foi negado pelo INSS. Ainda dá para fazer alguma coisa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Você pode apresentar recurso administrativo à Junta de Recursos em até 30 dias da ciência da decisão ou entrar com ação na Justiça Federal. O melhor caminho depende do motivo da negativa e das provas disponíveis. Por isso, o primeiro passo é analisar a carta de indeferimento. Recurso administrativo ou ação judicial"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto tempo o INSS demora para responder?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não existe um prazo fixo. O tempo varia conforme o benefício, a fila da agência e a necessidade de perícia ou avaliação social. Processos na Justiça Federal também têm duração variável. Acompanhamos cada etapa e avisamos sobre as movimentações."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quem trabalhou com ruído ou produtos químicos tem direito à aposentadoria especial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pode ter, se a exposição estiver comprovada em PPP e laudos técnicos. O tempo exigido é de 15, 20 ou 25 anos, conforme a atividade, e depois da reforma também há idade mínima ou regra de pontos. Períodos especiais trabalhados até 13/11/2019 podem ser convertidos para antecipar a aposentadoria comum. Aposentadoria especial em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que são as regras de transição da aposentadoria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "São as regras criadas pela Reforma da Previdência de 2019 para quem já contribuía antes dela: pontos, idade mínima progressiva, pedágio de 50% e pedágio de 100%. A pontuação e a idade mínima mudam todo ano. Cada regra leva a uma data e um valor diferentes, por isso vale simular antes de pedir. Advogado de aposentadoria em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quem tem direito ao BPC/LOAS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Idosos a partir de 65 anos e pessoas com deficiência de longo prazo cuja família tenha renda por pessoa baixa, em regra até 1/4 do salário mínimo. Não é preciso ter contribuído para o INSS, mas é necessário estar inscrito no CadÚnico. A Justiça admite, em alguns casos, a análise de outros fatores além da renda. Advogado para BPC/LOAS em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fui negado na perícia, mas não consigo trabalhar. O que faço?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Você pode apresentar recurso administrativo ou entrar com ação judicial, em que a perícia é feita por um médico nomeado pelo juiz. Laudos e exames atualizados fazem diferença. Ajudamos a organizar a documentação médica para a nova avaliação. Auxílio-doença e aposentadoria por invalidez"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Por quanto tempo o cônjuge recebe a pensão por morte?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende da idade do dependente na data do óbito, do tempo de união e do número de contribuições de quem faleceu. Para dependentes mais velhos, a pensão é vitalícia; para os mais jovens, tem prazo definido. Analisamos a situação da família para explicar o que se aplica. Pensão por morte do INSS em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Já sou aposentado. Vale a pena pedir revisão?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vale conferir quando há suspeita de períodos, salários ou tempo especial fora do cálculo. O prazo é de 10 anos a partir do primeiro pagamento. Refazemos o cálculo antes e só indicamos o pedido quando há diferença a seu favor. Revisão de aposentadoria em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que é planejamento previdenciário?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É um estudo do seu histórico de contribuições que mostra em que data você atinge cada regra de aposentadoria e o valor estimado em cada cenário. Faz mais sentido alguns anos antes de se aposentar, quando ainda dá para corrigir o CNIS e ajustar contribuições. Você recebe um relatório escrito no final. Planejamento previdenciário em Curitiba"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quais regiões vocês atendem presencialmente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Curitiba e região metropolitana, incluindo São José dos Pinhais, Colombo, Pinhais, Araucária, Campo Largo e Fazenda Rio Grande. O escritório fica no Centro, na Rua Marechal Deodoro, 630."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês atendem casos em outros estados?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Pedidos ao INSS são feitos pela internet e os processos na Justiça Federal são eletrônicos, o que permite atender pessoas de todo o Brasil pelo atendimento online."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://tavaresbressan.offstagealen.com/faq#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://tavaresbressan.offstagealen.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Perguntas frequentes",
+     "item": "https://tavaresbressan.offstagealen.com/faq"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+<div id="consent-bar" hidden role="region" aria-label="Aviso de cookies"
+  class="fixed inset-x-0 bottom-0 z-50 border-t border-brand/15 bg-white shadow-[0_-6px_24px_rgba(0,0,0,0.08)]">
+  <div class="container-site flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-base leading-snug text-ink/85">Usamos cookies de análise para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar.
+      <a href="/privacidade" class="inline-flex min-h-[44px] items-center font-semibold text-brand underline decoration-gold underline-offset-4">Saiba mais na Política de Privacidade</a></p>
+    <div class="flex shrink-0 gap-2">
+      <button type="button" data-consent="denied" class="btn border border-brand/30 text-brand hover:bg-brand-tint !min-h-[44px] !py-2">Recusar</button>
+      <button type="button" data-consent="granted" class="btn bg-brand text-white hover:bg-brand-soft !min-h-[44px] !py-2">Aceitar</button>
+    </div>
+  </div>
+</div>
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-3 focus:text-brand">Pular para o conteúdo</a>
+<header x-data="{ open: false }" @keydown.escape.window="open = false" class="sticky top-0 z-40 border-b border-brand/10 bg-white/95 backdrop-blur">
+  <div class="container-site flex items-center justify-between gap-4 py-2">
+    <a href="/" class="flex min-h-[44px] items-center" aria-label="Tavares Bressan Advocacia Previdenciária, página inicial">
+      <img src="/assets/img/logo.webp" alt="Tavares Bressan Advocacia Previdenciária" width="467" height="120" loading="lazy" decoding="async" class="h-10 w-auto sm:h-11">
+    </a>
+    <nav aria-label="Principal" class="hidden lg:block"><ul class="flex items-center gap-1"><li><a href="/servicos" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Áreas de atuação</a></li><li><a href="/sobre" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Sobre</a></li><li><a href="/blog" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Blog</a></li><li><a href="/faq" aria-current="page" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">FAQ</a></li><li><a href="/contato" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Contato</a></li></ul></nav>
+    <div class="hidden lg:block"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-brand text-white hover:bg-brand-soft !min-h-[44px] !px-5 !py-2 text-sm"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+    <button type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full text-brand hover:bg-brand-tint lg:hidden"
+      @click="open = !open" :aria-expanded="open ? 'true' : 'false'" aria-controls="menu-mobile">
+      <span class="sr-only" x-text="open ? 'Fechar menu' : 'Abrir menu'">Abrir menu</span>
+      <span x-show="!open"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span>
+      <span x-show="open" x-cloak><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+    </button>
+  </div>
+  <div id="menu-mobile" x-show="open" x-cloak x-transition.opacity class="border-t border-brand/10 bg-white lg:hidden">
+    <nav aria-label="Menu móvel" class="container-site pb-6 pt-2">
+      <ul><li><a href="/" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Início</a></li><li><a href="/servicos" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Áreas de atuação</a></li><li><a href="/sobre" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Sobre</a></li><li><a href="/blog" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Blog</a></li><li><a href="/faq" aria-current="page" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">FAQ</a></li><li><a href="/contato" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Contato</a></li></ul>
+      <div class="mt-5"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-brand text-white hover:bg-brand-soft w-full"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="relative isolate overflow-hidden bg-brand-dark text-white">
+  <div class="absolute inset-0 -z-10 bg-cover bg-center" style="background-image:url('/assets/img/pagina-topo.webp')" aria-hidden="true"></div>
+  <div class="absolute inset-0 -z-10 bg-hero-overlay" aria-hidden="true"></div>
+  <div class="container-site pb-16 pt-10 sm:pb-20 lg:pb-24 lg:pt-14">
+    <nav aria-label="Trilha de navegação" class="text-sm text-white/80"><ol class="flex flex-wrap items-center"><li class="flex items-center"><a href="/" class="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-gold-light underline-offset-4 hover:underline">Home</a></li><li class="flex items-center" aria-current="page"><span class="px-2 text-gold" aria-hidden="true">/</span><span class="font-medium text-white">Perguntas frequentes</span></li></ol></nav>
+    <h1 class="mt-4 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">Dúvidas Frequentes sobre Direito Previdenciário</h1>
+    <p class="mt-4 max-w-2xl text-lg text-white/85">Reunimos as perguntas que mais recebemos. Se a sua não estiver aqui, mande uma mensagem pelo WhatsApp.</p>
+    
+  </div>
+</section>
+<section class="bg-cream py-20 lg:py-[7em]">
+  <div class="container-site mx-auto max-w-4xl space-y-14"><div class="scroll-mt-24" id="documentos">
+      <h2 class="section-title text-2xl sm:text-3xl">Atendimento</h2>
+      <div class="mt-6"><div x-data="{ open: null }" class="space-y-3">
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc9-b1" aria-controls="acc9-p1" :aria-expanded="open === 1 ? 'true' : 'false'"
+      @click="open = open === 1 ? null : 1"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Posso pedir o benefício sozinho pelo Meu INSS. Por que ter um advogado previdenciário?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 1 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc9-p1" role="region" aria-labelledby="acc9-b1" x-show="open === 1" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Pode, e muita gente faz isso. O advogado confere o CNIS, encontra períodos que faltam e compara as regras possíveis antes do pedido. Também acompanha exigências do INSS e controla prazos de recurso. Isso reduz o risco de indeferimento e de um benefício calculado abaixo do devido.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc9-b2" aria-controls="acc9-p2" :aria-expanded="open === 2 ? 'true' : 'false'"
+      @click="open = open === 2 ? null : 2"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Moro fora de Curitiba. Posso ser atendido?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 2 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc9-p2" role="region" aria-labelledby="acc9-b2" x-show="open === 2" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Sim. O atendimento online vale para qualquer cidade do Brasil. Os documentos são enviados por foto ou PDF, as conversas acontecem por WhatsApp e videochamada e o contrato é assinado digitalmente. Pedidos ao INSS e processos na Justiça Federal são feitos de forma eletrônica.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc9-b3" aria-controls="acc9-p3" :aria-expanded="open === 3 ? 'true' : 'false'"
+      @click="open = open === 3 ? null : 3"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Preciso ir até o escritório?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 3 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc9-p3" role="region" aria-labelledby="acc9-b3" x-show="open === 3" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Não é obrigatório. Quem prefere atendimento presencial pode agendar um horário no escritório, no Centro de Curitiba, de segunda a sexta, das 9h às 18h.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/contato">Endereço e como chegar</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc9-b4" aria-controls="acc9-p4" :aria-expanded="open === 4 ? 'true' : 'false'"
+      @click="open = open === 4 ? null : 4"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Como acompanho o andamento do meu caso?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 4 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc9-p4" role="region" aria-labelledby="acc9-b4" x-show="open === 4" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>A equipe avisa pelo WhatsApp cada movimentação importante, como exigências do INSS, perícias agendadas e decisões. Você também pode pedir uma atualização a qualquer momento.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc9-b5" aria-controls="acc9-p5" :aria-expanded="open === 5 ? 'true' : 'false'"
+      @click="open = open === 5 ? null : 5"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quais documentos preciso separar para a primeira análise?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 5 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc9-p5" role="region" aria-labelledby="acc9-b5" x-show="open === 5" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Documento com foto, CPF, carteiras de trabalho, carnês de contribuição e, se tiver, a carta de indeferimento do INSS. Para aposentadoria especial, o PPP de cada empresa. Em casos de incapacidade, laudos e exames recentes. Se você não tiver o extrato do CNIS, ajudamos a tirar.</p></div>
+</div>
+</div></div>
+    </div><div class="scroll-mt-24" >
+      <h2 class="section-title text-2xl sm:text-3xl">Honorários e contrato</h2>
+      <div class="mt-6"><div x-data="{ open: null }" class="space-y-3">
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc10-b1" aria-controls="acc10-p1" :aria-expanded="open === 1 ? 'true' : 'false'"
+      @click="open = open === 1 ? null : 1"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Como são cobrados os honorários?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 1 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc10-p1" role="region" aria-labelledby="acc10-b1" x-show="open === 1" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Os honorários são definidos em contrato escrito, depois da análise do caso e antes de qualquer pedido ao INSS. A forma de cobrança varia conforme o tipo de caso e é explicada na conversa inicial. Você só assina se estiver de acordo.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc10-b2" aria-controls="acc10-p2" :aria-expanded="open === 2 ? 'true' : 'false'"
+      @click="open = open === 2 ? null : 2"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>A primeira análise tem custo?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 2 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc10-p2" role="region" aria-labelledby="acc10-b2" x-show="open === 2" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>A conversa inicial e a análise preliminar dos documentos servem para dizer se há um caminho possível e como seria o trabalho. As condições de cada etapa são informadas antes, sem cobrança surpresa.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc10-b3" aria-controls="acc10-p3" :aria-expanded="open === 3 ? 'true' : 'false'"
+      @click="open = open === 3 ? null : 3"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quais as formas de pagamento?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 3 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc10-p3" role="region" aria-labelledby="acc10-b3" x-show="open === 3" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>As formas e datas de pagamento ficam definidas no contrato, de acordo com o tipo de caso. Tudo é combinado por escrito antes do início do trabalho.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc10-b4" aria-controls="acc10-p4" :aria-expanded="open === 4 ? 'true' : 'false'"
+      @click="open = open === 4 ? null : 4"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Vocês garantem que vou conseguir o benefício?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 4 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc10-p4" role="region" aria-labelledby="acc10-b4" x-show="open === 4" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Não. Nenhum advogado pode garantir resultado, e o Código de Ética da advocacia proíbe essa promessa. O que garantimos é uma análise técnica honesta, a orientação sobre o melhor caminho e o acompanhamento cuidadoso do seu caso.</p></div>
+</div>
+</div></div>
+    </div><div class="scroll-mt-24" >
+      <h2 class="section-title text-2xl sm:text-3xl">Benefícios e prazos</h2>
+      <div class="mt-6"><div x-data="{ open: null }" class="space-y-3">
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b1" aria-controls="acc11-p1" :aria-expanded="open === 1 ? 'true' : 'false'"
+      @click="open = open === 1 ? null : 1"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Meu pedido foi negado pelo INSS. Ainda dá para fazer alguma coisa?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 1 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p1" role="region" aria-labelledby="acc11-b1" x-show="open === 1" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Sim. Você pode apresentar recurso administrativo à Junta de Recursos em até 30 dias da ciência da decisão ou entrar com ação na Justiça Federal. O melhor caminho depende do motivo da negativa e das provas disponíveis. Por isso, o primeiro passo é analisar a carta de indeferimento.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/blog/recurso-administrativo-ou-acao-judicial-inss">Recurso administrativo ou ação judicial</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b2" aria-controls="acc11-p2" :aria-expanded="open === 2 ? 'true' : 'false'"
+      @click="open = open === 2 ? null : 2"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quanto tempo o INSS demora para responder?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 2 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p2" role="region" aria-labelledby="acc11-b2" x-show="open === 2" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Não existe um prazo fixo. O tempo varia conforme o benefício, a fila da agência e a necessidade de perícia ou avaliação social. Processos na Justiça Federal também têm duração variável. Acompanhamos cada etapa e avisamos sobre as movimentações.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b3" aria-controls="acc11-p3" :aria-expanded="open === 3 ? 'true' : 'false'"
+      @click="open = open === 3 ? null : 3"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quem trabalhou com ruído ou produtos químicos tem direito à aposentadoria especial?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 3 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p3" role="region" aria-labelledby="acc11-b3" x-show="open === 3" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Pode ter, se a exposição estiver comprovada em PPP e laudos técnicos. O tempo exigido é de 15, 20 ou 25 anos, conforme a atividade, e depois da reforma também há idade mínima ou regra de pontos. Períodos especiais trabalhados até 13/11/2019 podem ser convertidos para antecipar a aposentadoria comum.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/aposentadoria-especial">Aposentadoria especial em Curitiba</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b4" aria-controls="acc11-p4" :aria-expanded="open === 4 ? 'true' : 'false'"
+      @click="open = open === 4 ? null : 4"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>O que são as regras de transição da aposentadoria?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 4 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p4" role="region" aria-labelledby="acc11-b4" x-show="open === 4" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>São as regras criadas pela Reforma da Previdência de 2019 para quem já contribuía antes dela: pontos, idade mínima progressiva, pedágio de 50% e pedágio de 100%. A pontuação e a idade mínima mudam todo ano. Cada regra leva a uma data e um valor diferentes, por isso vale simular antes de pedir.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/aposentadoria">Advogado de aposentadoria em Curitiba</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b5" aria-controls="acc11-p5" :aria-expanded="open === 5 ? 'true' : 'false'"
+      @click="open = open === 5 ? null : 5"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quem tem direito ao BPC/LOAS?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 5 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p5" role="region" aria-labelledby="acc11-b5" x-show="open === 5" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Idosos a partir de 65 anos e pessoas com deficiência de longo prazo cuja família tenha renda por pessoa baixa, em regra até 1/4 do salário mínimo. Não é preciso ter contribuído para o INSS, mas é necessário estar inscrito no CadÚnico. A Justiça admite, em alguns casos, a análise de outros fatores além da renda.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/bpc-loas">Advogado para BPC/LOAS em Curitiba</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b6" aria-controls="acc11-p6" :aria-expanded="open === 6 ? 'true' : 'false'"
+      @click="open = open === 6 ? null : 6"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Fui negado na perícia, mas não consigo trabalhar. O que faço?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 6 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p6" role="region" aria-labelledby="acc11-b6" x-show="open === 6" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Você pode apresentar recurso administrativo ou entrar com ação judicial, em que a perícia é feita por um médico nomeado pelo juiz. Laudos e exames atualizados fazem diferença. Ajudamos a organizar a documentação médica para a nova avaliação.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/auxilio-por-incapacidade">Auxílio-doença e aposentadoria por invalidez</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b7" aria-controls="acc11-p7" :aria-expanded="open === 7 ? 'true' : 'false'"
+      @click="open = open === 7 ? null : 7"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Por quanto tempo o cônjuge recebe a pensão por morte?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 7 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p7" role="region" aria-labelledby="acc11-b7" x-show="open === 7" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Depende da idade do dependente na data do óbito, do tempo de união e do número de contribuições de quem faleceu. Para dependentes mais velhos, a pensão é vitalícia; para os mais jovens, tem prazo definido. Analisamos a situação da família para explicar o que se aplica.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/pensao-por-morte">Pensão por morte do INSS em Curitiba</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b8" aria-controls="acc11-p8" :aria-expanded="open === 8 ? 'true' : 'false'"
+      @click="open = open === 8 ? null : 8"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Já sou aposentado. Vale a pena pedir revisão?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 8 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p8" role="region" aria-labelledby="acc11-b8" x-show="open === 8" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Vale conferir quando há suspeita de períodos, salários ou tempo especial fora do cálculo. O prazo é de 10 anos a partir do primeiro pagamento. Refazemos o cálculo antes e só indicamos o pedido quando há diferença a seu favor.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/revisao-de-aposentadoria">Revisão de aposentadoria em Curitiba</a></p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc11-b9" aria-controls="acc11-p9" :aria-expanded="open === 9 ? 'true' : 'false'"
+      @click="open = open === 9 ? null : 9"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>O que é planejamento previdenciário?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 9 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc11-p9" role="region" aria-labelledby="acc11-b9" x-show="open === 9" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>É um estudo do seu histórico de contribuições que mostra em que data você atinge cada regra de aposentadoria e o valor estimado em cada cenário. Faz mais sentido alguns anos antes de se aposentar, quando ainda dá para corrigir o CNIS e ajustar contribuições. Você recebe um relatório escrito no final.</p><p class="mt-2"><a class="font-semibold text-brand underline decoration-gold underline-offset-4" href="/servicos/planejamento-previdenciario">Planejamento previdenciário em Curitiba</a></p></div>
+</div>
+</div></div>
+    </div><div class="scroll-mt-24" >
+      <h2 class="section-title text-2xl sm:text-3xl">Área de atendimento</h2>
+      <div class="mt-6"><div x-data="{ open: null }" class="space-y-3">
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc12-b1" aria-controls="acc12-p1" :aria-expanded="open === 1 ? 'true' : 'false'"
+      @click="open = open === 1 ? null : 1"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Quais regiões vocês atendem presencialmente?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 1 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc12-p1" role="region" aria-labelledby="acc12-b1" x-show="open === 1" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Curitiba e região metropolitana, incluindo São José dos Pinhais, Colombo, Pinhais, Araucária, Campo Largo e Fazenda Rio Grande. O escritório fica no Centro, na Rua Marechal Deodoro, 630.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc12-b2" aria-controls="acc12-p2" :aria-expanded="open === 2 ? 'true' : 'false'"
+      @click="open = open === 2 ? null : 2"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Vocês atendem casos em outros estados?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 2 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc12-p2" role="region" aria-labelledby="acc12-b2" x-show="open === 2" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Sim. Pedidos ao INSS são feitos pela internet e os processos na Justiça Federal são eletrônicos, o que permite atender pessoas de todo o Brasil pelo atendimento online.</p></div>
+</div>
+</div></div>
+    </div></div>
+</section>
+<section class="py-20 lg:py-[7em]" aria-labelledby="nao-encontrou">
+  <div class="container-site">
+    <div class="mx-auto flex max-w-[720px] flex-col items-center rounded-card bg-brand p-8 text-center text-white sm:p-[3em]">
+      <h2 id="nao-encontrou" class="section-title text-white">Não Encontrou Sua Dúvida?</h2>
+      <p class="mt-4 text-white/85">Mande sua pergunta pelo WhatsApp e a equipe responde.</p>
+      <div class="mt-8"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-white text-brand hover:bg-brand-soft hover:text-white "><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-brand-deep text-white/80">
+  <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:py-16">
+    <div class="lg:col-span-4">
+      <p class="text-lg font-semibold text-white">Tavares Bressan Sociedade de Advogados</p>
+      <p class="mt-1 text-sm text-gold-light">OAB/PR 0.000 · CNPJ 00.000.000/0001-00</p>
+      <address class="mt-5 space-y-3 not-italic">
+        <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Marechal Deodoro, 630, Conj. 1204, Centro, Curitiba - PR, 80010-010</span></p>
+        <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Seg a Sex 9h às 18h</span></p>
+        <p><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="footer-link gap-3"><svg class="h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>WhatsApp (41) 90000-0000</span></a></p>
+        <p><a href="https://instagram.com/tavaresbressan.adv" target="_blank" rel="noopener" class="footer-link gap-3"><svg class="h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg><span>Instagram @tavaresbressan.adv</span></a></p>
+      </address>
+    </div>
+    <div class="lg:col-span-4">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Áreas de atuação</p>
+      <ul class="mt-3"><li><a href="/servicos/aposentadoria" class="footer-link">Aposentadoria por Idade e por Tempo de Contribuição</a></li><li><a href="/servicos/aposentadoria-especial" class="footer-link">Aposentadoria Especial</a></li><li><a href="/servicos/bpc-loas" class="footer-link">BPC/LOAS</a></li><li><a href="/servicos/auxilio-por-incapacidade" class="footer-link">Auxílio por Incapacidade</a></li><li><a href="/servicos/pensao-por-morte" class="footer-link">Pensão por Morte</a></li><li><a href="/servicos/revisao-de-aposentadoria" class="footer-link">Revisão de Aposentadoria</a></li><li><a href="/servicos/planejamento-previdenciario" class="footer-link">Planejamento Previdenciário</a></li></ul>
+    </div>
+    <div class="lg:col-span-2">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Escritório</p>
+      <ul class="mt-3">
+        <li><a href="/sobre" class="footer-link">Sobre</a></li>
+        <li><a href="/blog" class="footer-link">Blog</a></li>
+        <li><a href="/faq" class="footer-link">FAQ</a></li>
+        <li><a href="/contato" class="footer-link">Contato</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-2">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Legal</p>
+      <ul class="mt-3"><li><a href="/privacidade" class="footer-link">Política de Privacidade</a></li></ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-site space-y-2 py-6 text-base text-white/65 md:text-sm">
+      <p>As informações deste site têm caráter informativo e não substituem a análise individual de cada caso.</p>
+      <p>Projeto exemplo: empresa fictícia criada para portfólio. · Desenvolvido por Duplo A Studio</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/script.js" defer></script>
+</body>
+</html>

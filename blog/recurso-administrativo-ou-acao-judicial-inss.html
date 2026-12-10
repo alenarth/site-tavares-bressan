@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>
+  /* Google Consent Mode v2: tudo negado por padrão, antes de qualquer tag do Google */
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+  try {
+    if (localStorage.getItem('tb_consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<!-- GA4 desativado: google_analytics_id vazio no briefing.
+     Para ativar, troque G-XXXXXXXXXX pelo ID real e remova este comentário em volta das duas linhas abaixo.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recurso Administrativo INSS ou Ação Judicial? | Curitiba</title>
+<meta name="description" content="Benefício negado pelo INSS? Compare recurso administrativo e ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.">
+<!-- Projeto exemplo de portfólio (empresa fictícia): publicado com noindex para não aparecer nas buscas. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Tavares Bressan Advocacia Previdenciária">
+<meta property="og:title" content="Recurso Administrativo INSS ou Ação Judicial? | Curitiba">
+<meta property="og:description" content="Benefício negado pelo INSS? Compare recurso administrativo e ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.">
+<meta property="og:url" content="https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss">
+<meta property="og:image" content="https://tavaresbressan.offstagealen.com/assets/img/blog-recurso-administrativo-ou-acao-judicial-inss.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Capa do artigo: Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Recurso Administrativo INSS ou Ação Judicial? | Curitiba">
+<meta name="twitter:description" content="Benefício negado pelo INSS? Compare recurso administrativo e ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.">
+<meta name="twitter:image" content="https://tavaresbressan.offstagealen.com/assets/img/blog-recurso-administrativo-ou-acao-judicial-inss.webp">
+<meta name="twitter:image:alt" content="Capa do artigo: Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial">
+<meta name="theme-color" content="#1F3A34">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Blog Tavares Bressan" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: { DEFAULT: '#1F3A34', dark: '#14271F', deep: '#0E1C18', soft: '#2E5249', tint: '#E4EBE8' },
+          gold: { DEFAULT: '#B08D57', light: '#D9C29A', soft: '#F1E9DC' },
+          cream: '#F7F5F0',
+          ink: '#1A1A1A'
+        },
+        fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+        borderRadius: { card: '15px', sm7: '7px' },
+        backgroundImage: {
+          'hero-overlay': 'linear-gradient(135deg, rgba(14,28,24,1) 0%, rgba(14,28,24,0.1) 100%)'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<meta property="article:published_time" content="2026-12-03">
+<meta name="author" content="Rafael Bressan">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://tavaresbressan.offstagealen.com/#organization",
+   "name": "Tavares Bressan Advocacia Previdenciária",
+   "legalName": "Tavares Bressan Sociedade de Advogados",
+   "alternateName": "Tavares Bressan",
+   "url": "https://tavaresbressan.offstagealen.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://tavaresbressan.offstagealen.com/#logo",
+    "url": "https://tavaresbressan.offstagealen.com/assets/img/logo.webp",
+    "contentUrl": "https://tavaresbressan.offstagealen.com/assets/img/logo.webp",
+    "width": 467,
+    "height": 120,
+    "caption": "Tavares Bressan Advocacia Previdenciária"
+   },
+   "image": {
+    "@id": "https://tavaresbressan.offstagealen.com/#logo"
+   },
+   "telephone": "+5541900000000",
+   "taxID": "00.000.000/0001-00",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Registro da sociedade na OAB",
+    "value": "OAB/PR 0.000"
+   },
+   "foundingDate": "2012",
+   "sameAs": [
+    "https://instagram.com/tavaresbressan.adv"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tavaresbressan.offstagealen.com/#website",
+   "url": "https://tavaresbressan.offstagealen.com/",
+   "name": "Tavares Bressan Advocacia Previdenciária",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://tavaresbressan.offstagealen.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss",
+   "url": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss",
+   "name": "Recurso Administrativo INSS ou Ação Judicial? | Curitiba",
+   "description": "Benefício negado pelo INSS? Compare recurso administrativo e ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.",
+   "isPartOf": {
+    "@id": "https://tavaresbressan.offstagealen.com/#website"
+   },
+   "inLanguage": "pt-BR",
+   "breadcrumb": {
+    "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#article"
+   },
+   "hasPart": {
+    "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#faq"
+   },
+   "datePublished": "2026-12-03T09:00:00-03:00",
+   "dateModified": "2026-12-03T09:00:00-03:00",
+   "author": {
+    "@id": "https://tavaresbressan.offstagealen.com/sobre#rafael-bressan"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://tavaresbressan.offstagealen.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://tavaresbressan.offstagealen.com/blog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial",
+     "item": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://tavaresbressan.offstagealen.com/sobre#rafael-bressan",
+   "name": "Rafael Bressan",
+   "jobTitle": "Sócio",
+   "worksFor": {
+    "@id": "https://tavaresbressan.offstagealen.com/#organization"
+   },
+   "description": "Advogado há 10 anos, trabalhou seis anos com cálculos atuariais antes da advocacia. Cuida das revisões de benefício e dos cálculos de tempo de contribuição do escritório.",
+   "url": "https://tavaresbressan.offstagealen.com/sobre"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#article",
+   "headline": "Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial",
+   "description": "Benefício negado pelo INSS? Compare recurso administrativo e ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://tavaresbressan.offstagealen.com/assets/img/blog-recurso-administrativo-ou-acao-judicial-inss.webp",
+    "width": 1200,
+    "height": 675
+   },
+   "author": {
+    "@id": "https://tavaresbressan.offstagealen.com/sobre#rafael-bressan"
+   },
+   "publisher": {
+    "@id": "https://tavaresbressan.offstagealen.com/#organization"
+   },
+   "datePublished": "2026-12-03T09:00:00-03:00",
+   "dateModified": "2026-12-03T09:00:00-03:00",
+   "mainEntityOfPage": {
+    "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss"
+   },
+   "isPartOf": {
+    "@id": "https://tavaresbressan.offstagealen.com/blog#blog"
+   },
+   "articleSection": "Revisão, pensão e recursos",
+   "keywords": "recurso administrativo INSS",
+   "wordCount": 819,
+   "inLanguage": "pt-BR",
+   "about": {
+    "@id": "https://tavaresbressan.offstagealen.com/servicos/revisao-de-aposentadoria#service"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss#faq",
+   "url": "https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss",
+   "isPartOf": {
+    "@id": "https://tavaresbressan.offstagealen.com/#website"
+   },
+   "inLanguage": "pt-BR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Qual o prazo para recorrer de uma decisão do INSS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O recurso administrativo deve ser apresentado em até 30 dias, contados da data em que você tomou ciência da decisão."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso entrar na Justiça sem ter recorrido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. É preciso ter feito o pedido no INSS e recebido a negativa, mas não é obrigatório passar pelo recurso administrativo antes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O recurso administrativo tem custo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O recurso ao CRPS não tem taxas nem custas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Perdi o prazo do recurso. E agora?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ainda é possível fazer um novo pedido no INSS ou entrar com ação na Justiça Federal. O caminho depende do motivo da negativa e das provas disponíveis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se eu entrar com a ação, o recurso continua?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A lei prevê que a ação judicial sobre o mesmo assunto importa renúncia ao recurso administrativo."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+<div id="consent-bar" hidden role="region" aria-label="Aviso de cookies"
+  class="fixed inset-x-0 bottom-0 z-50 border-t border-brand/15 bg-white shadow-[0_-6px_24px_rgba(0,0,0,0.08)]">
+  <div class="container-site flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-base leading-snug text-ink/85">Usamos cookies de análise para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar.
+      <a href="/privacidade" class="inline-flex min-h-[44px] items-center font-semibold text-brand underline decoration-gold underline-offset-4">Saiba mais na Política de Privacidade</a></p>
+    <div class="flex shrink-0 gap-2">
+      <button type="button" data-consent="denied" class="btn border border-brand/30 text-brand hover:bg-brand-tint !min-h-[44px] !py-2">Recusar</button>
+      <button type="button" data-consent="granted" class="btn bg-brand text-white hover:bg-brand-soft !min-h-[44px] !py-2">Aceitar</button>
+    </div>
+  </div>
+</div>
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-3 focus:text-brand">Pular para o conteúdo</a>
+<header x-data="{ open: false }" @keydown.escape.window="open = false" class="sticky top-0 z-40 border-b border-brand/10 bg-white/95 backdrop-blur">
+  <div class="container-site flex items-center justify-between gap-4 py-2">
+    <a href="/" class="flex min-h-[44px] items-center" aria-label="Tavares Bressan Advocacia Previdenciária, página inicial">
+      <img src="/assets/img/logo.webp" alt="Tavares Bressan Advocacia Previdenciária" width="467" height="120" loading="lazy" decoding="async" class="h-10 w-auto sm:h-11">
+    </a>
+    <nav aria-label="Principal" class="hidden lg:block"><ul class="flex items-center gap-1"><li><a href="/servicos" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Áreas de atuação</a></li><li><a href="/sobre" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Sobre</a></li><li><a href="/blog" aria-current="page" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Blog</a></li><li><a href="/faq" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">FAQ</a></li><li><a href="/contato" class="inline-flex min-h-[44px] items-center rounded-full px-4 font-medium text-ink/80 hover:text-brand aria-[current=page]:text-brand aria-[current=page]:underline decoration-gold decoration-2 underline-offset-8">Contato</a></li></ul></nav>
+    <div class="hidden lg:block"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-brand text-white hover:bg-brand-soft !min-h-[44px] !px-5 !py-2 text-sm"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+    <button type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full text-brand hover:bg-brand-tint lg:hidden"
+      @click="open = !open" :aria-expanded="open ? 'true' : 'false'" aria-controls="menu-mobile">
+      <span class="sr-only" x-text="open ? 'Fechar menu' : 'Abrir menu'">Abrir menu</span>
+      <span x-show="!open"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span>
+      <span x-show="open" x-cloak><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+    </button>
+  </div>
+  <div id="menu-mobile" x-show="open" x-cloak x-transition.opacity class="border-t border-brand/10 bg-white lg:hidden">
+    <nav aria-label="Menu móvel" class="container-site pb-6 pt-2">
+      <ul><li><a href="/" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Início</a></li><li><a href="/servicos" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Áreas de atuação</a></li><li><a href="/sobre" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Sobre</a></li><li><a href="/blog" aria-current="page" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Blog</a></li><li><a href="/faq" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">FAQ</a></li><li><a href="/contato" @click="open = false" class="flex min-h-[48px] items-center border-b border-brand/10 text-lg font-medium text-ink aria-[current=page]:text-brand">Contato</a></li></ul>
+      <div class="mt-5"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-brand text-white hover:bg-brand-soft w-full"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="relative isolate overflow-hidden bg-brand-dark text-white">
+  <div class="absolute inset-0 -z-10 bg-cover bg-center" style="background-image:url('/assets/img/pagina-topo.webp')" aria-hidden="true"></div>
+  <div class="absolute inset-0 -z-10 bg-hero-overlay" aria-hidden="true"></div>
+  <div class="container-site pb-16 pt-10 sm:pb-20 lg:pb-24 lg:pt-14">
+    <nav aria-label="Trilha de navegação" class="text-sm text-white/80"><ol class="flex flex-wrap items-center"><li class="flex items-center"><a href="/" class="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-gold-light underline-offset-4 hover:underline">Home</a></li><li class="flex items-center"><span class="px-2 text-gold" aria-hidden="true">/</span><a href="/blog" class="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-gold-light underline-offset-4 hover:underline">Blog</a></li><li class="flex items-center" aria-current="page"><span class="px-2 text-gold" aria-hidden="true">/</span><span class="font-medium text-white">Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial</span></li></ol></nav>
+    <h1 class="mt-4 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial</h1>
+    
+    <p class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-white/85">
+      <span>Publicado em <time datetime="2026-12-03">3 de dezembro de 2026</time></span><span aria-hidden="true">·</span>
+      <span>Por Rafael Bressan, OAB/PR 00.001</span></p>
+  </div>
+</section>
+<article class="py-14 lg:py-20">
+  <div class="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_300px]">
+    <div class="min-w-0">
+      <img src="/assets/img/blog-recurso-administrativo-ou-acao-judicial-inss.webp" alt="Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial" width="1200" height="675" loading="lazy" decoding="async" class="aspect-[16/9] w-full rounded-card object-cover">
+      <nav aria-labelledby="sumario-titulo" class="mt-10 rounded-card bg-cream p-6 lg:hidden">
+        <p id="sumario-titulo" class="font-semibold">Neste artigo</p>
+        <ol class="mt-2 list-decimal pl-5"><li><a href="#entenda-a-negativa" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Antes de tudo: entenda a negativa</a></li><li><a href="#recurso-administrativo" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Como funciona o recurso administrativo</a></li><li><a href="#acao-judicial" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Como funciona a ação judicial</a></li><li><a href="#comparacao" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Comparação lado a lado</a></li><li><a href="#quando-cada-um" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Quando cada caminho costuma fazer sentido</a></li><li><a href="#nao-da-para-os-dois" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Não dá para seguir os dois caminhos ao mesmo tempo</a></li><li><a href="#documentos" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Documentos para separar</a></li><li><a href="#perguntas-frequentes" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Perguntas frequentes</a></li></ol>
+      </nav>
+      <div class="prose-post mt-10">
+        <p>Quando o INSS nega um benefício, a pessoa tem basicamente dois caminhos para contestar a decisão: o recurso administrativo, dentro da própria Previdência, e a ação judicial, na Justiça Federal. Os dois são legítimos, mas funcionam de formas diferentes e não podem ser usados ao mesmo tempo para o mesmo pedido.</p>
+<p>Neste artigo, comparo os dois caminhos de forma prática. As explicações valem para aposentadorias, benefícios por incapacidade, BPC/LOAS e <a href="/servicos/pensao-por-morte">pensão por morte do INSS</a>, entre outros. Quando o problema está no cálculo de um benefício já concedido, o assunto é outro: a <a href="/servicos/revisao-de-aposentadoria">revisão de aposentadoria</a>, que tem prazo de 10 anos.</p>
+        <h2 id="entenda-a-negativa">Antes de tudo: entenda a negativa</h2>
+<p>A carta de indeferimento, também chamada de comunicação de decisão, traz o motivo da negativa. Os motivos mais frequentes são falta de tempo de contribuição ou de carência, perda da qualidade de segurado, períodos não reconhecidos, incapacidade não constatada na perícia e renda acima do limite, no caso do BPC.</p>
+<p>Também vale baixar a cópia do processo administrativo no Meu INSS. Ali aparecem os documentos que o INSS considerou, os períodos que aceitou e os que recusou. É comum descobrir que o problema estava em um documento que não foi enviado ou em um período que não chegou a ser analisado.</p><h2 id="recurso-administrativo">Como funciona o recurso administrativo</h2>
+<p>O recurso é julgado pelo Conselho de Recursos da Previdência Social (CRPS), um órgão que não faz parte do INSS. Na primeira etapa, ele vai para uma Junta de Recursos. Em alguns casos, ainda cabe recurso às Câmaras de Julgamento.</p>
+<ul>
+<li><strong>Prazo:</strong> 30 dias a partir da ciência da decisão.</li>
+<li><strong>Custo:</strong> não há taxas nem custas.</li>
+<li><strong>Como fazer:</strong> pelo Meu INSS, pelo telefone 135 ou em uma agência.</li>
+<li><strong>Provas:</strong> é possível juntar novos documentos e pedir diligências, como a reanálise de períodos.</li>
+<li><strong>Duração:</strong> varia bastante; não há prazo fixo de julgamento.</li>
+</ul>
+<p>Antes de o recurso seguir para o CRPS, o próprio INSS pode rever a decisão, se os novos documentos forem suficientes para isso.</p><h2 id="acao-judicial">Como funciona a ação judicial</h2>
+<p>A ação é proposta na Justiça Federal. Quando o valor da causa é de até 60 salários mínimos, ela tramita no Juizado Especial Federal (JEF), que tem procedimento mais simples e não cobra custas no primeiro grau.</p>
+<p>Para entrar com a ação, é preciso ter feito o pedido no INSS antes. O Supremo Tribunal Federal já decidiu que, em regra, sem o pedido administrativo não há interesse em ir à Justiça. Mas não é preciso esperar o recurso administrativo: com a negativa em mãos, já é possível ajuizar a ação.</p>
+<p>Na Justiça, o juiz pode determinar perícia médica, perícia técnica em empresas, ouvir testemunhas e analisar provas que o INSS não aceitou. Isso costuma ser relevante em casos de trabalho rural, união estável e atividade especial, em que a prova testemunhal pode complementar os documentos.</p><h2 id="comparacao">Comparação lado a lado</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Critério</th><th scope="col">Recurso administrativo</th><th scope="col">Ação judicial</th></tr></thead>
+<tbody>
+<tr><th scope="row">Quem decide</th><td>Juntas de Recursos do CRPS</td><td>Justiça Federal (JEF, até 60 salários mínimos)</td></tr>
+<tr><th scope="row">Prazo para entrar</th><td>30 dias da ciência da decisão</td><td>Sem prazo curto; atrasados prescrevem em 5 anos</td></tr>
+<tr><th scope="row">Custos</th><td>Sem custas</td><td>Sem custas no primeiro grau do JEF</td></tr>
+<tr><th scope="row">Provas</th><td>Documentos e diligências</td><td>Documentos, perícias e testemunhas</td></tr>
+<tr><th scope="row">Advogado</th><td>Não obrigatório</td><td>Não obrigatório no primeiro grau do JEF</td></tr>
+<tr><th scope="row">Duração</th><td>Variável</td><td>Variável</td></tr>
+</tbody></table></div><h2 id="quando-cada-um">Quando cada caminho costuma fazer sentido</h2>
+<p>Não existe uma resposta única. Alguns critérios ajudam na escolha:</p>
+<ul>
+<li>O <strong>recurso</strong> costuma fazer sentido quando o problema é documental e simples de corrigir, como um período comprovado que não foi considerado, ou quando ainda é possível reunir documentos dentro do prazo.</li>
+<li>A <strong>ação judicial</strong> costuma fazer sentido quando a negativa depende de uma avaliação que dificilmente mudará na via administrativa, como a conclusão da perícia médica, ou quando a prova depende de testemunhas ou de perícia técnica.</li>
+<li>A <strong>urgência</strong> também pesa. Em benefícios por incapacidade, quem está sem renda pode pedir ao juiz uma decisão provisória logo no início do processo, que é analisada conforme as provas apresentadas.</li>
+</ul>
+<p>Essa avaliação depende do motivo da negativa e das provas disponíveis em cada caso. Nenhum dos dois caminhos tem resultado garantido.</p><h2 id="nao-da-para-os-dois">Não dá para seguir os dois caminhos ao mesmo tempo</h2>
+<p>A Lei 8.213/1991 prevê que entrar com ação judicial sobre o mesmo assunto significa renunciar ao recurso administrativo. Na prática, se você recorreu e depois decide ir à Justiça, o recurso deixa de ser analisado.</p>
+<p>Por isso, a decisão precisa ser tomada com calma, mas sem perder o prazo de 30 dias do recurso. Se o prazo estiver acabando e a estratégia ainda não estiver definida, vale buscar orientação o quanto antes.</p><h2 id="documentos">Documentos para separar</h2>
+<ul>
+<li>carta de indeferimento e cópia do processo administrativo;</li>
+<li>extrato do CNIS;</li>
+<li>carteiras de trabalho, carnês e holerites;</li>
+<li>documentos específicos do benefício: PPP e laudos para atividade especial, laudos médicos para incapacidade, provas de união estável para pensão por morte, CadÚnico e comprovantes de renda para o BPC.</li>
+</ul>
+<p>Se a negativa foi de auxílio-doença, veja também <a href="/blog/auxilio-doenca-negado-o-que-fazer">o que fazer depois da perícia</a>. Para quem trabalhou exposto a agentes nocivos, a página de <a href="/servicos/aposentadoria-especial">aposentadoria especial</a> explica como o PPP é usado. E, para ver todas as áreas de atuação, conheça o <a href="/">escritório de advocacia previdenciária em Curitiba</a>.</p>
+        <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+      </div>
+      <div class="mt-6"><div x-data="{ open: null }" class="space-y-3">
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc15-b1" aria-controls="acc15-p1" :aria-expanded="open === 1 ? 'true' : 'false'"
+      @click="open = open === 1 ? null : 1"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Qual o prazo para recorrer de uma decisão do INSS?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 1 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc15-p1" role="region" aria-labelledby="acc15-b1" x-show="open === 1" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>O recurso administrativo deve ser apresentado em até 30 dias, contados da data em que você tomou ciência da decisão.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc15-b2" aria-controls="acc15-p2" :aria-expanded="open === 2 ? 'true' : 'false'"
+      @click="open = open === 2 ? null : 2"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Posso entrar na Justiça sem ter recorrido?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 2 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc15-p2" role="region" aria-labelledby="acc15-b2" x-show="open === 2" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Sim. É preciso ter feito o pedido no INSS e recebido a negativa, mas não é obrigatório passar pelo recurso administrativo antes.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc15-b3" aria-controls="acc15-p3" :aria-expanded="open === 3 ? 'true' : 'false'"
+      @click="open = open === 3 ? null : 3"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>O recurso administrativo tem custo?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 3 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc15-p3" role="region" aria-labelledby="acc15-b3" x-show="open === 3" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Não. O recurso ao CRPS não tem taxas nem custas.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc15-b4" aria-controls="acc15-p4" :aria-expanded="open === 4 ? 'true' : 'false'"
+      @click="open = open === 4 ? null : 4"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Perdi o prazo do recurso. E agora?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 4 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc15-p4" role="region" aria-labelledby="acc15-b4" x-show="open === 4" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Ainda é possível fazer um novo pedido no INSS ou entrar com ação na Justiça Federal. O caminho depende do motivo da negativa e das provas disponíveis.</p></div>
+</div>
+<div class="rounded-card bg-white text-ink shadow-sm">
+  <h3 class="text-base font-semibold sm:text-lg">
+    <button type="button" id="acc15-b5" aria-controls="acc15-p5" :aria-expanded="open === 5 ? 'true' : 'false'"
+      @click="open = open === 5 ? null : 5"
+      class="flex min-h-[44px] w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left">
+      <span>Se eu entrar com a ação, o recurso continua?</span>
+      <span class="shrink-0 text-gold transition-transform duration-200" :class="open === 5 && 'rotate-180'"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+  </h3>
+  <div id="acc15-p5" role="region" aria-labelledby="acc15-b5" x-show="open === 5" x-transition.opacity x-cloak
+    class="px-5 pb-5 text-ink/80"><p>Não. A lei prevê que a ação judicial sobre o mesmo assunto importa renúncia ao recurso administrativo.</p></div>
+</div>
+</div></div>
+      <p class="mt-8 rounded-card border border-brand/10 bg-cream p-5 text-base text-ink/75 md:text-[15px]">Este conteúdo é informativo e reflete as regras vigentes na data de publicação. Cada caso precisa de análise individual.</p>
+      <div class="mt-8 flex flex-col items-center rounded-card bg-brand p-8 text-center text-white">
+        <p class="text-xl font-medium">Ficou com dúvida sobre o seu caso? Fale com a equipe pelo WhatsApp.</p>
+        <div class="mt-6"><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="btn bg-white text-brand hover:bg-brand-soft hover:text-white "><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Falar no WhatsApp</span></a></div>
+        <div class="mt-3"><a href="/servicos/revisao-de-aposentadoria" class="inline-flex min-h-[44px] items-center gap-2 font-semibold underline decoration-gold decoration-2 underline-offset-4 text-white hover:text-gold-light">Conheça a área de Revisão de Aposentadoria <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+      </div>
+      <aside aria-label="Sobre o autor" class="mt-10 flex flex-col gap-5 rounded-card bg-white p-6 shadow-sm ring-1 ring-brand/10 sm:flex-row sm:items-center">
+        <img src="/assets/img/rafael-bressan.webp" alt="Foto de Rafael Bressan" width="600" height="600" loading="lazy" decoding="async" class="h-24 w-24 shrink-0 rounded-full border-[5px] border-gold-soft object-cover">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-soft">Sobre o autor</p>
+          <p class="mt-1 text-lg font-semibold text-brand">Rafael Bressan</p>
+          <p class="text-sm text-ink/65">Sócio · OAB/PR 00.001</p>
+          <p class="mt-2 text-ink/80">Advogado há 10 anos, trabalhou seis anos com cálculos atuariais antes da advocacia. Cuida das revisões de benefício e dos cálculos de tempo de contribuição do escritório.</p>
+        </div>
+      </aside>
+    </div>
+    <aside class="hidden lg:block">
+      <nav aria-labelledby="sumario-titulo-lg" class="sticky top-24 rounded-card bg-cream p-6">
+        <p id="sumario-titulo-lg" class="font-semibold">Neste artigo</p>
+        <ol class="mt-2 list-decimal pl-5 text-base md:text-[15px]"><li><a href="#entenda-a-negativa" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Antes de tudo: entenda a negativa</a></li><li><a href="#recurso-administrativo" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Como funciona o recurso administrativo</a></li><li><a href="#acao-judicial" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Como funciona a ação judicial</a></li><li><a href="#comparacao" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Comparação lado a lado</a></li><li><a href="#quando-cada-um" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Quando cada caminho costuma fazer sentido</a></li><li><a href="#nao-da-para-os-dois" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Não dá para seguir os dois caminhos ao mesmo tempo</a></li><li><a href="#documentos" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Documentos para separar</a></li><li><a href="#perguntas-frequentes" class="inline-flex min-h-[44px] items-center py-1 text-brand underline decoration-gold/50 underline-offset-4 hover:decoration-gold">Perguntas frequentes</a></li></ol>
+      </nav>
+    </aside>
+  </div>
+</article>
+<section class="bg-cream py-20 lg:py-[5em]" aria-labelledby="leia-tambem">
+  <div class="container-site">
+    <h2 id="leia-tambem" class="section-title text-center">Leia também</h2>
+    <div class="mx-auto mt-10 grid max-w-4xl gap-[21px] sm:grid-cols-2"><article class="flex flex-col overflow-hidden rounded-card bg-white shadow-sm ring-1 ring-brand/5">
+  <img src="/assets/img/blog-regras-de-transicao-aposentadoria.webp" alt="Regras de Transição da Aposentadoria: Qual Vale para Você" width="1200" height="675" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover">
+  <div class="flex flex-1 flex-col p-6">
+    <p class="text-sm text-ink/65"><time datetime="2026-11-12">12 de novembro de 2026</time> · Helena Tavares</p>
+    <h3 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/regras-de-transicao-aposentadoria" class="inline-block py-[10px] -my-[10px] hover:text-brand-soft">Regras de Transição da Aposentadoria: Qual Vale para Você</a></h3>
+    <p class="mt-3 flex-1 text-ink/75">Pontos, idade mínima progressiva, pedágio de 50% e pedágio de 100%: como cada regra funciona em 2026 e como comparar as opções antes do pedido.</p>
+    <a href="/blog/regras-de-transicao-aposentadoria" class="inline-flex min-h-[44px] items-center gap-2 font-semibold underline decoration-gold decoration-2 underline-offset-4 text-brand hover:text-brand-soft">Ler o guia das regras de transição <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+</article><article class="flex flex-col overflow-hidden rounded-card bg-white shadow-sm ring-1 ring-brand/5">
+  <img src="/assets/img/blog-auxilio-doenca-negado-o-que-fazer.webp" alt="Auxílio-Doença Negado: O Que Fazer Depois da Perícia" width="1200" height="675" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover">
+  <div class="flex flex-1 flex-col p-6">
+    <p class="text-sm text-ink/65"><time datetime="2026-11-26">26 de novembro de 2026</time> · Camila Rocha</p>
+    <h3 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/auxilio-doenca-negado-o-que-fazer" class="inline-block py-[10px] -my-[10px] hover:text-brand-soft">Auxílio-Doença Negado: O Que Fazer Depois da Perícia</a></h3>
+    <p class="mt-3 flex-1 text-ink/75">Os motivos mais comuns da negativa, os prazos que importam e os três caminhos possíveis depois da perícia: novo pedido, recurso ou ação judicial.</p>
+    <a href="/blog/auxilio-doenca-negado-o-que-fazer" class="inline-flex min-h-[44px] items-center gap-2 font-semibold underline decoration-gold decoration-2 underline-offset-4 text-brand hover:text-brand-soft">Ler o que fazer após a negativa do auxílio <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+</article></div>
+  </div>
+</section>
+</main>
+<footer class="bg-brand-deep text-white/80">
+  <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:py-16">
+    <div class="lg:col-span-4">
+      <p class="text-lg font-semibold text-white">Tavares Bressan Sociedade de Advogados</p>
+      <p class="mt-1 text-sm text-gold-light">OAB/PR 0.000 · CNPJ 00.000.000/0001-00</p>
+      <address class="mt-5 space-y-3 not-italic">
+        <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Marechal Deodoro, 630, Conj. 1204, Centro, Curitiba - PR, 80010-010</span></p>
+        <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Seg a Sex 9h às 18h</span></p>
+        <p><a href="https://wa.me/5541900000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso%20no%20INSS." target="_blank" rel="noopener" class="footer-link gap-3"><svg class="h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>WhatsApp (41) 90000-0000</span></a></p>
+        <p><a href="https://instagram.com/tavaresbressan.adv" target="_blank" rel="noopener" class="footer-link gap-3"><svg class="h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg><span>Instagram @tavaresbressan.adv</span></a></p>
+      </address>
+    </div>
+    <div class="lg:col-span-4">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Áreas de atuação</p>
+      <ul class="mt-3"><li><a href="/servicos/aposentadoria" class="footer-link">Aposentadoria por Idade e por Tempo de Contribuição</a></li><li><a href="/servicos/aposentadoria-especial" class="footer-link">Aposentadoria Especial</a></li><li><a href="/servicos/bpc-loas" class="footer-link">BPC/LOAS</a></li><li><a href="/servicos/auxilio-por-incapacidade" class="footer-link">Auxílio por Incapacidade</a></li><li><a href="/servicos/pensao-por-morte" class="footer-link">Pensão por Morte</a></li><li><a href="/servicos/revisao-de-aposentadoria" class="footer-link">Revisão de Aposentadoria</a></li><li><a href="/servicos/planejamento-previdenciario" class="footer-link">Planejamento Previdenciário</a></li></ul>
+    </div>
+    <div class="lg:col-span-2">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Escritório</p>
+      <ul class="mt-3">
+        <li><a href="/sobre" class="footer-link">Sobre</a></li>
+        <li><a href="/blog" class="footer-link">Blog</a></li>
+        <li><a href="/faq" class="footer-link">FAQ</a></li>
+        <li><a href="/contato" class="footer-link">Contato</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-2">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-gold-light">Legal</p>
+      <ul class="mt-3"><li><a href="/privacidade" class="footer-link">Política de Privacidade</a></li></ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-site space-y-2 py-6 text-base text-white/65 md:text-sm">
+      <p>As informações deste site têm caráter informativo e não substituem a análise individual de cada caso.</p>
+      <p>Projeto exemplo: empresa fictícia criada para portfólio. · Desenvolvido por Duplo A Studio</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/script.js" defer></script>
+</body>
+</html>

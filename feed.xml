@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Blog sobre INSS e Aposentadoria | Tavares Bressan Advocacia Previdenciária</title>
+    <link>https://tavaresbressan.offstagealen.com/blog</link>
+    <atom:link href="https://tavaresbressan.offstagealen.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Conteúdos sobre aposentadoria, regras de transição, BPC/LOAS, auxílio por incapacidade, pensão por morte e revisão, escritos por advogados previdenciários.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Benefício Negado pelo INSS: Recurso Administrativo ou Ação Judicial</title>
+      <link>https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss</link>
+      <guid isPermaLink="true">https://tavaresbressan.offstagealen.com/blog/recurso-administrativo-ou-acao-judicial-inss</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Rafael Bressan</dc:creator>
+      <category>Revisão, pensão e recursos</category>
+      <description>Benefício negado pelo INSS? Entenda as diferenças entre o recurso administrativo e a ação na Justiça Federal: prazos, custos, provas e quando cada caminho faz sentido.</description>
+    </item>
+    <item>
+      <title>Auxílio-Doença Negado: O Que Fazer Depois da Perícia</title>
+      <link>https://tavaresbressan.offstagealen.com/blog/auxilio-doenca-negado-o-que-fazer</link>
+      <guid isPermaLink="true">https://tavaresbressan.offstagealen.com/blog/auxilio-doenca-negado-o-que-fazer</guid>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Camila Rocha</dc:creator>
+      <category>Incapacidade e BPC/LOAS</category>
+      <description>Teve o auxílio-doença negado pelo INSS? Veja os motivos mais comuns, os prazos e os caminhos possíveis: novo pedido, recurso administrativo ou ação judicial.</description>
+    </item>
+    <item>
+      <title>Regras de Transição da Aposentadoria: Qual Vale para Você</title>
+      <link>https://tavaresbressan.offstagealen.com/blog/regras-de-transicao-aposentadoria</link>
+      <guid isPermaLink="true">https://tavaresbressan.offstagealen.com/blog/regras-de-transicao-aposentadoria</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Helena Tavares</dc:creator>
+      <category>Aposentadoria e regras de transição</category>
+      <description>Entenda as quatro regras de transição da Reforma da Previdência, os requisitos em 2026 e por que comparar as opções antes de pedir a aposentadoria no INSS.</description>
+    </item>
+  </channel>
+</rss>
